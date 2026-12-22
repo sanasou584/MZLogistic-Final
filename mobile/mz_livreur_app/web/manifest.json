@@ -1,0 +1,9 @@
+{
+  "name": "MZ Livreur",
+  "short_name": "MZ Livreur",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1A2B4A",
+  "theme_color": "#1A2B4A",
+  "description": "Application livreur MZ Logistic"
+}

@@ -1,0 +1,434 @@
+{
+  "governorates": [
+    {
+      "name": "Ariana",
+      "delegations": [
+        {
+          "name": "Ariana Ville",
+          "localities": [
+            "Ariana",
+            "Menzah 5",
+            "Menzah 6"
+          ]
+        },
+        {
+          "name": "La Soukra",
+          "localities": [
+            "La Soukra",
+            "Chotrana"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Beja",
+      "delegations": [
+        {
+          "name": "Beja Nord",
+          "localities": [
+            "Beja",
+            "Sidi Ismail"
+          ]
+        },
+        {
+          "name": "Medjez El Bab",
+          "localities": [
+            "Medjez El Bab"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ben Arous",
+      "delegations": [
+        {
+          "name": "Ben Arous",
+          "localities": [
+            "Ben Arous",
+            "El Mourouj"
+          ]
+        },
+        {
+          "name": "Hammam Lif",
+          "localities": [
+            "Hammam Lif",
+            "Boumhel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bizerte",
+      "delegations": [
+        {
+          "name": "Bizerte Nord",
+          "localities": [
+            "Bizerte",
+            "Corniche"
+          ]
+        },
+        {
+          "name": "Menzel Bourguiba",
+          "localities": [
+            "Menzel Bourguiba"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gabes",
+      "delegations": [
+        {
+          "name": "Gabes Ville",
+          "localities": [
+            "Gabes",
+            "Chenini"
+          ]
+        },
+        {
+          "name": "Mareth",
+          "localities": [
+            "Mareth"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gafsa",
+      "delegations": [
+        {
+          "name": "Gafsa Nord",
+          "localities": [
+            "Gafsa",
+            "Sidi Ahmed Zarrouk"
+          ]
+        },
+        {
+          "name": "Metlaoui",
+          "localities": [
+            "Metlaoui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jendouba",
+      "delegations": [
+        {
+          "name": "Jendouba",
+          "localities": [
+            "Jendouba"
+          ]
+        },
+        {
+          "name": "Tabarka",
+          "localities": [
+            "Tabarka",
+            "Ain Draham"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kairouan",
+      "delegations": [
+        {
+          "name": "Kairouan Nord",
+          "localities": [
+            "Kairouan",
+            "El Mansoura"
+          ]
+        },
+        {
+          "name": "Kairouan Sud",
+          "localities": [
+            "Kairouan Sud"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kasserine",
+      "delegations": [
+        {
+          "name": "Kasserine Nord",
+          "localities": [
+            "Kasserine"
+          ]
+        },
+        {
+          "name": "Sbeitla",
+          "localities": [
+            "Sbeitla"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kebili",
+      "delegations": [
+        {
+          "name": "Kebili Sud",
+          "localities": [
+            "Kebili"
+          ]
+        },
+        {
+          "name": "Douz",
+          "localities": [
+            "Douz"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Le Kef",
+      "delegations": [
+        {
+          "name": "Le Kef Est",
+          "localities": [
+            "Le Kef"
+          ]
+        },
+        {
+          "name": "Tajerouine",
+          "localities": [
+            "Tajerouine"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mahdia",
+      "delegations": [
+        {
+          "name": "Mahdia",
+          "localities": [
+            "Mahdia",
+            "Hiboun"
+          ]
+        },
+        {
+          "name": "Ksour Essef",
+          "localities": [
+            "Ksour Essef"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Manouba",
+      "delegations": [
+        {
+          "name": "Manouba",
+          "localities": [
+            "Manouba",
+            "Denden"
+          ]
+        },
+        {
+          "name": "Oued Ellil",
+          "localities": [
+            "Oued Ellil"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Medenine",
+      "delegations": [
+        {
+          "name": "Medenine Nord",
+          "localities": [
+            "Medenine"
+          ]
+        },
+        {
+          "name": "Djerba Houmt Souk",
+          "localities": [
+            "Houmt Souk"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monastir",
+      "delegations": [
+        {
+          "name": "Monastir",
+          "localities": [
+            "Monastir",
+            "Skanes"
+          ]
+        },
+        {
+          "name": "Moknine",
+          "localities": [
+            "Moknine"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nabeul",
+      "delegations": [
+        {
+          "name": "Nabeul",
+          "localities": [
+            "Nabeul",
+            "Dar Chaabane"
+          ]
+        },
+        {
+          "name": "Hammamet",
+          "localities": [
+            "Hammamet",
+            "Yasmine Hammamet"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sfax",
+      "delegations": [
+        {
+          "name": "Sfax Ville",
+          "localities": [
+            "Sfax",
+            "Sakiet Ezzit"
+          ]
+        },
+        {
+          "name": "Sfax Sud",
+          "localities": [
+            "Sfax Sud"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sidi Bouzid",
+      "delegations": [
+        {
+          "name": "Sidi Bouzid Ouest",
+          "localities": [
+            "Sidi Bouzid"
+          ]
+        },
+        {
+          "name": "Regueb",
+          "localities": [
+            "Regueb"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Siliana",
+      "delegations": [
+        {
+          "name": "Siliana Nord",
+          "localities": [
+            "Siliana"
+          ]
+        },
+        {
+          "name": "Makthar",
+          "localities": [
+            "Makthar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sousse",
+      "delegations": [
+        {
+          "name": "Sousse Ville",
+          "localities": [
+            "Sousse",
+            "Boujaafar"
+          ]
+        },
+        {
+          "name": "Hammam Sousse",
+          "localities": [
+            "Hammam Sousse",
+            "Kantaoui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tataouine",
+      "delegations": [
+        {
+          "name": "Tataouine Nord",
+          "localities": [
+            "Tataouine"
+          ]
+        },
+        {
+          "name": "Ghomrassen",
+          "localities": [
+            "Ghomrassen"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tozeur",
+      "delegations": [
+        {
+          "name": "Tozeur",
+          "localities": [
+            "Tozeur"
+          ]
+        },
+        {
+          "name": "Nefta",
+          "localities": [
+            "Nefta"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tunis",
+      "delegations": [
+        {
+          "name": "Tunis Ville",
+          "localities": [
+            "Centre Ville",
+            "Bab Bhar",
+            "Lafayette"
+          ]
+        },
+        {
+          "name": "Carthage",
+          "localities": [
+            "Carthage",
+            "Sidi Bou Said"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zaghouan",
+      "delegations": [
+        {
+          "name": "Zaghouan",
+          "localities": [
+            "Zaghouan"
+          ]
+        },
+        {
+          "name": "El Fahs",
+          "localities": [
+            "El Fahs"
+          ]
+        }
+      ]
+    }
+  ]
+}

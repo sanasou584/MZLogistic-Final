@@ -1,0 +1,84 @@
+{
+   "checksum": "57f1fc4bfad248a74726d41cf49ecfaf",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13374971964177628",
+            "date_last_used": "0",
+            "guid": "8291cf6b-ccb6-448b-9935-e29c80ad1a89",
+            "id": "7",
+            "name": "Calendrier_DS-Exam_S1P1-2024-2025-ING-3 (1).pdf",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "file:///C:/Users/user/Downloads/Calendrier_DS-Exam_S1P1-2024-2025-ING-3%20(1).pdf",
+            "visit_count": 0
+         }, {
+            "date_added": "13389998214175255",
+            "date_last_used": "13399158327015541",
+            "guid": "300fab41-5acd-4a3b-b763-29fefe6e8b8c",
+            "id": "8",
+            "name": "GitHub - siwar-zr/Java-Tic-F",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://github.com/siwar-zr/Java-Tic-F",
+            "visit_count": 5
+         }, {
+            "date_added": "13408142400223265",
+            "date_last_used": "13412008597782126",
+            "guid": "1a5a5bf7-9205-406f-a5c3-bc79f4570600",
+            "id": "9",
+            "name": "Diagramme sans nom.drawio - draw.io",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://app.diagrams.net/#G1OAvgC_ZKa4arPWT5RxMkxiP94V7v5fqI#%7B%22pageId%22%3A%22f7uR3MLGQGNyFt-i6cZH%22%7D",
+            "visit_count": 9
+         } ],
+         "date_added": "13431130527993043",
+         "date_last_used": "0",
+         "date_modified": "13408142400223265",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Barre des favoris",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13431130527993043",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Autres favoris",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13431130527993043",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Favoris de l’appareil mobile",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13431130527993043",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Espaces de travail",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CosBCg4IiIECEgiR3O38nwEAABIAGlgyTXpGYkFyaGI5TzVYTXJ1dE9LcHBXZnZYUmIxL2hQVlBBS1B4Rm14Zmt1UTBFOW9LeWNISlcycXlMWklSbFRmYmgzSmswUStqSndwV0hQam9NaGlYQT09KhhmYXhHemFpUkhqYzZSMWhOV3Z0YktnPT1IA6AGCRKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQ3MGUxZTE5Mi00OGY5LTU5MjgtYjNiNS01NTcxYWYzZjQ2ZjEYACAAKAAw75aQ2sIyOMWckNrCMkDFnJDawjJKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAASjgEIBRKJAQocd1JCclpMKzZQQTlhdktnak5QN0pYRExjZnZzPRIkNzIzMjMzOWYtNGM0My01NjgxLThhZDktNmQwN2EwZTNlYjIxGAAgACgAMIHbmKbDMzis25imwzNArNuYpsMzShxubXg2NXNRRHZ4SThUZ0VlditBK250dG9TbjQ9WgBlAAAAAMI+AmAAEqwBCAgSpwEKHE51c1V5c2FvTUJQMXlvSWJBMU9RU0svbmdROD0SJDMwMGZhYjQxLTVhY2QtNGEzYi1iNzYzLTI5ZmVmZTZlOGI4YxgAIAAoADD1vtXvxDM4q+T/yuYyQKvk/8rmMkocWE1VSXJHWlpTSWNGRlZibGs4eFB4WStFZThBPVoeIhxwY2ZpcDdNSDBrRVhMS0RmdVkxQUYvV0lWa009ZdeRPTnCPgJgBRKOAQgCEokBChxZY1NUb252RVNQd3FDczRMMmNyVmh2NjhMOTg9EiQ2ODQyNDRkMC1iN2E4LTUxNGEtYWJiMC1kMDRmNjkzZmIwZjMYACAAKAAw6paQ2sIyOMCbkNrCMkDAm5DawjJKHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAwj4CYAASrQEICRKoAQocNmdVVjgrSmxjTTk4SlNjTnBXY04wTWdTL25jPRIkMWE1YTViZjctOTIwNS00MDZmLWE1YzMtYmM3OWY0NTcwNjAwGAAgACgAMPS+1e/EMzjBzJmmwzNAwcyZpsMzShxrS3Zxc3dtT3NzK29lV1ZIb0FsVTNkRnVmcG89Wh8iHbhCOEtiR2xYR25uMjVrblFLSGh4RzQrVnJaV1U9ZXbcpbfCPgJgBRKsAQgHEqcBChxHdkg4dG5aVDA4OUlUYjlFUTYvNk1WTmt6QTg9EiQ4MjkxY2Y2Yi1jY2I2LTQ0OGItOTkzNS1lMjljODBhZDFhODkYACAAKAAw877V78QzOKGqy9rCMkChqsvawjJKHEc2V0pkaFFINzJROXV3M3ZHWFZsbFY0ZDFPYz1aHiIcT0hmWUpKTVRCS0NDeVNoM09DR0RDT0NhMTFzPWV3cGyjwj4CYAUSjgEIARKJAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRIkNzExMDIxMTctYjQ1My01ZTdhLTg4OGUtOTM0ZjcxOWUyYjVjGAAgACgAMOmWkNrCMjiRm5DawjJAkZuQ2sIyShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAAMI+AmAAMAA4AA==",
+   "version": 1
+}
